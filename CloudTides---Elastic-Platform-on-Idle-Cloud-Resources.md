@@ -10,7 +10,7 @@ In addition, SETI@home is based on the BOINC program to distribute the jobs to t
 Organizations/programs like SETI@home are the demanders of our project, while enterprises with private cloud are the suppliers. As VMware's product is the most used virtualization software in the market, our project assumes that the suppliers have vSphere in their private cloud and thus we can use vSphere API to communicate with the private cloud.
 
 From a single enterprise viewpoint, they can contribute idle resources to multiple science research projects and from a science research project viewpoint, they can distribute computing jobs to multiple enterprises. We want to have a stats center to collect usage data.
-
+![CloudTides_Overview](https://raw.githubusercontent.com/dzl84/CloudTides/master/doc/CloudTides_Overview.jpg)
 # The Architecture
 Project Tides is the middleman between the demander and the supplier. It will have the following modules.
 * Resource Registration \
@@ -39,7 +39,7 @@ In this module, the administrator can define which external project/site the ent
 This module will try to estimate the value the enterprise has contributed to the research projects. 
 * Dashboard \
 The dashboard will provide UI for the above modules, show the contribution history and the current status of the workloads.
-
+![CloudTides Architecture](https://raw.githubusercontent.com/dzl84/CloudTides/master/doc/CloudTides_Architecture.jpg)
 # The Contribution Workloads
 In the current phase, we will only support the contribution workloads to run BOINC program to contribute to a BOINC-based project. Therefore, each VM will be a BOINC client with some configurations to point to the specific BOINC server. We will provide the base template to have BOINC program installed and the administrator can customize it to add more tools as needed.
 
