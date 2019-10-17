@@ -1,0 +1,1 @@
+## Setup a vm with BOINC client installed
