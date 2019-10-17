@@ -16,7 +16,7 @@ shell.set --enabled true
 SSH to your VM,
 
 ```
-ssh username@hostname
+ssh username@ip_address
 ```
 
 Install BOINC client in your VM,
