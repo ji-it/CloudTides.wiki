@@ -6,10 +6,12 @@
 
 ### Reference: https://yeasy.gitbooks.io/docker_practice/install/ubuntu.html
 
-> $ sudo apt-get update
+···
+$ sudo apt-get update
 
-> $ sudo apt-get install \
+$ sudo apt-get install \
     apt-transport-https \
     ca-certificates \
     curl \
     software-properties-common
+···
