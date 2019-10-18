@@ -64,3 +64,13 @@ We need to exit from our system and return to it to test whether the docker-CE r
 $ docker run hello-world
 
 ```
+
+## Choice I: get an image from other resources
+```
+$ docker pull [option] [Docker Registry address[:port]/]repository[:tag]
+
+The default repository address is Docker Hub. For example, we can test:
+
+$ docker pull ubuntu:18.04
+
+```
