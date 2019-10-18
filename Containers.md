@@ -85,3 +85,9 @@ $ docker run -it --rm \
 
 The command starts an interactive shell under the image `ubuntu:18.04`. 
 Here, we can use the command `cat /etc/os-release` to check the properties of our image which is running. To exit the container, type `exit`. 
+
+### List the existing images
+
+```
+$ docker image ls
+```
