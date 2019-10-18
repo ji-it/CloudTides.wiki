@@ -91,3 +91,9 @@ Here, we can use the command `cat /etc/os-release` to check the properties of ou
 ```
 $ docker image ls
 ```
+
+### Delete the existing images
+
+```
+$ docker image rm [options] <image1> [<image2> ...]
+```
