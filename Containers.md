@@ -97,3 +97,5 @@ $ docker image ls
 ```
 $ docker image rm [options] <image1> [<image2> ...]
 ```
+
+## Use Dockerfile to build an image
