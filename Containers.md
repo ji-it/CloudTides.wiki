@@ -1,3 +1,5 @@
+**Containers** let several processes to share the same kernel and some of the packages and commands without knowing the existence of each other. 
+
 # Set up a K8S cluster
 
 # Build a docker image
