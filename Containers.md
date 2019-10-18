@@ -65,7 +65,8 @@ $ docker run hello-world
 
 ```
 
-## Choice I: get an image from other resources
+## Get an image from other resources like Docker Hub
+
 ```
 $ docker pull [option] [Docker Registry address[:port]/]repository[:tag]
 
@@ -73,4 +74,11 @@ The default repository address is Docker Hub. For example, we can test:
 
 $ docker pull ubuntu:18.04
 
+```
+### Run the image
+
+```
+$ docker run -it --rm \
+    ubuntu:18.04 \
+    bash
 ```
