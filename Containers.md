@@ -82,3 +82,5 @@ $ docker run -it --rm \
     ubuntu:18.04 \
     bash
 ```
+
+Here, we can use the command `cat /etc/os-release` to check the properties of our image which is running. 
