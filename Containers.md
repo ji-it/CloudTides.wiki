@@ -1,5 +1,9 @@
 **Containers** let several processes to share the same kernel and some of the packages and commands without knowing the existence of each other. 
 
+# About `etcd`
+
+With `etcd` we can build a cluster. 
+
 # Set up a K8S cluster
 
 # Build a docker image
