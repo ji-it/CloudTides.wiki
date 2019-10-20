@@ -3,3 +3,6 @@ The idea of cloud tides draws its inspiration from the idea of the rise and fall
 
 # Design
 ![Cloud Tides Logo](https://github.com/dzl84/CloudTides/blob/master/doc/logo/tides_logo.png)
+
+# Cloud Tides Structure Image
+![Cloud Tides Workflow](https://github.com/dzl84/CloudTides/blob/master/doc/logo/tides_workflow.png)
