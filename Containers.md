@@ -4,6 +4,17 @@
 
 With `etcd` we can build a cluster. 
 
+## Download & Decompression
+
+Here, we download the files, decompress them and put them into right directories. Then we start `etcd'. 
+```
+$ curl -L https://github.com/etcd-io/etcd/releases/download/v3.4.0/etcd-v3.4.0-linux-amd64.tar.gz -o etcd-v3.4.0-linux-amd64.tar.gz
+$ tar xzvf etcd-v3.4.0-linux-amd64.tar.gz
+$ cd etcd-v3.4.0-linux-amd64
+$ sudo cp etcd* /usr/local/bin/
+$ etcd
+```
+
 # Set up a K8S cluster
 
 # Build a docker image
@@ -44,7 +55,6 @@ $ sudo add-apt-repository \
 
 ```
 $ sudo apt-get update
-
 $ sudo apt-get install docker-ce
 ```
 
@@ -56,7 +66,6 @@ $ sudo systemctl start docker
 ```
 
 ### Set a new user group
-
 ``sudo'' is already added in the group, and we can add ``ve450'' in the group by:
 
 ```
@@ -68,7 +77,6 @@ $ sudo usermod -aG docker ve450
 We need to exit from our system and return to it to test whether the docker-CE runs well. We need to refer to the following command: 
 ```
 $ docker run hello-world
-
 ```
 
 ## Get an image from other resources like Docker Hub
@@ -77,9 +85,7 @@ $ docker run hello-world
 $ docker pull [option] [Docker Registry address[:port]/]repository[:tag]
 
 The default repository address is Docker Hub. For example, we can test:
-
 $ docker pull ubuntu:18.04
-
 ```
 ### Run the image
 
