@@ -1,11 +1,9 @@
 **Containers** let several processes to share the same kernel and some of the packages and commands without knowing the existence of each other. 
 
 # About `etcd`
-
 With `etcd` we can build a cluster. 
 
 ## Download & Decompression
-
 Here, we download the files, decompress them and put them into right directories. Then we start `etcd`. 
 ```
 $ curl -L https://github.com/etcd-io/etcd/releases/download/v3.4.0/etcd-v3.4.0-linux-amd64.tar.gz -o etcd-v3.4.0-linux-amd64.tar.gz
@@ -16,6 +14,9 @@ $ etcd
 ```
 
 # Set up a K8S cluster
+
+## About `Kubernetes`
+`Kubernetes' can assign the containers that are submitted by users to one of its nodes. 
 
 # Build a docker image
 
