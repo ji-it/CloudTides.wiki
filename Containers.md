@@ -51,7 +51,8 @@ $ etcdctl member list
 # Set up a K8S cluster
 
 ## About `Kubernetes`
-`Kubernetes` can assign the containers that are submitted by users to one of its nodes. 
+`Kubernetes` can assign the containers that are submitted by users to one of its nodes. It has a structure like
+![K8S](https://static001.infoq.cn/resource/image/d5/96/d552582add20217effce933e998d9196.png)
 
 # Build a docker image
 
