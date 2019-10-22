@@ -53,6 +53,33 @@ $ etcdctl member list
 ## About `Kubernetes`
 `Kubernetes` can assign the containers that are submitted by users to one of its nodes. It has a structure like
 ![K8S](https://static001.infoq.cn/resource/image/d5/96/d552582add20217effce933e998d9196.png)
+https://yeasy.gitbooks.io/docker_practice/kubernetes/_images/k8s-singlenode-docker.png
+
+## Method to deal with the **Time Exceeds** issue
+Since we need to use `Kubernetes` in mainland China and the gcr.io is blocked, we can make use of https://dockerhub.azk8s.cn, a docker hub that is accessible in China. 
+
+We use `vim` to add the following json text in `/etc/docker/daemon.json`:
+```
+{
+  "registry-mirrors": [
+    "https://dockerhub.azk8s.cn",
+    "https://reg-mirror.qiniu.com"
+  ]
+}
+```
+Then we restart the `docker`:
+```
+$ sudo systemctl daemon-reload
+$ sudo systemctl restart docker
+```
+To check whether the configuration process succeeds, we use `$ docker info`. If the following texts appear, the process succeeds. 
+```
+Registry Mirrors:
+ https://dockerhub.azk8s.cn/
+```
+To use the images, we replace the normal `gcd.io` with `gcr.azk8s.cn`. 
+
+## Installation of 
 
 # Build a docker image
 
