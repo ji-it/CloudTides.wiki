@@ -16,7 +16,7 @@ $ etcd
 # Set up a K8S cluster
 
 ## About `Kubernetes`
-`Kubernetes' can assign the containers that are submitted by users to one of its nodes. 
+`Kubernetes` can assign the containers that are submitted by users to one of its nodes. 
 
 # Build a docker image
 
