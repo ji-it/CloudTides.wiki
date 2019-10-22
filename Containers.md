@@ -80,7 +80,8 @@ Registry Mirrors:
 ```
 To use the images, we replace the normal `gcd.io` with `gcr.azk8s.cn`. 
 
-## Installation of 
+## Installation of `Kubernetes`
+Here, all gcr.io have been replaced into `gcr.azk8s.cn`. 
 
 # Build a docker image
 
