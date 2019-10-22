@@ -1,16 +1,51 @@
 **Containers** let several processes to share the same kernel and some of the packages and commands without knowing the existence of each other. 
 
 # About `etcd`
-With `etcd` we can build a cluster. 
+With `etcd` we can build a cluster. As for the installation of `etcd`, we can refer to https://ywnz.com/linuxyffq/2262.html
 
-## Download & Decompression
-Here, we download the files, decompress them and put them into right directories. Then we start `etcd`. 
+## Installation
 ```
-$ curl -L https://github.com/etcd-io/etcd/releases/download/v3.4.0/etcd-v3.4.0-linux-amd64.tar.gz -o etcd-v3.4.0-linux-amd64.tar.gz
-$ tar xzvf etcd-v3.4.0-linux-amd64.tar.gz
-$ cd etcd-v3.4.0-linux-amd64
-$ sudo cp etcd* /usr/local/bin/
-$ etcd
+$ sudo apt -y install wget
+$ wget https://github.com/etcd-io/etcd/releases/download/v3.3.10/etcd-v3.3.10-linux-amd64.tar.gz
+$ tar xvf etcd-v3.3.10-linux-amd64.tar.gz
+$ cd etcd-v3.3.10-linux-amd64
+$ sudo mv etcd etcdctl /usr/local/bin
+$ sudo mkdir -p /var/lib/etcd/
+$ sudo mkdir /etc/etcd
+$ sudo groupadd --system etcd
+$ sudo useradd -s /sbin/nologin --system -g etcd etcd
+$ sudo chown -R etcd:etcd /var/lib/etcd/
+```
+
+## Configuration & Starting `etcd`
+### Start a `systemmd` file
+```
+$ sudo vim /etc/systemd/system/etcd.service
+```
+### Use `vim` to add the following message into the file
+```
+[Unit]
+Description=etcd key-value store
+Documentation=https://github.com/etcd-io/etcd
+After=network.target
+[Service]
+User=etcd
+Type=notify
+Environment=ETCD_DATA_DIR=/var/lib/etcd
+Environment=ETCD_NAME=%m
+ExecStart=/usr/local/bin/etcd
+Restart=always
+RestartSec=10s
+LimitNOFILE=40000
+[Install]
+WantedBy=multi-user.target
+```
+### Start the `etcd`
+```
+$ sudo systemctl  daemon-reload
+$ sudo systemctl  start etcd.service
+$ ss -tunelp | grep 2379
+$ etcdctl member list
 ```
 
 # Set up a K8S cluster
