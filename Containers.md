@@ -52,8 +52,9 @@ $ etcdctl member list
 
 ## About `Kubernetes`
 `Kubernetes` can assign the containers that are submitted by users to one of its nodes. It has a structure like
+
 ![K8S](https://static001.infoq.cn/resource/image/d5/96/d552582add20217effce933e998d9196.png)
-https://yeasy.gitbooks.io/docker_practice/kubernetes/_images/k8s-singlenode-docker.png
+![K8S_2](https://yeasy.gitbooks.io/docker_practice/kubernetes/_images/k8s-singlenode-docker.png)
 
 ## Method to deal with the **Time Exceeds** issue
 Since we need to use `Kubernetes` in mainland China and the gcr.io is blocked, we can make use of https://dockerhub.azk8s.cn, a docker hub that is accessible in China. 
