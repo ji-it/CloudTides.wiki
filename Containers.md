@@ -173,6 +173,11 @@ RUN buildDeps='gcc libc6-dev make wget' \
     && wget -O redis.tar.gz "http://download.redis.io/releases/redis-5.0.3.tar.gz" \
     && ....
 ```
+### Make use of the revised `Dockerfile`
+In the documentary where the `Dockerfile` is newed, we use the command
+```
+$ docker build [option] <context path/URL/-> .
+```
 
 
 
