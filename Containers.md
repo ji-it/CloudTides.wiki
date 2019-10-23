@@ -85,6 +85,8 @@ Here, all gcr.io have been replaced into `gcr.azk8s.cn`.
 
 # Build a docker image
 
+![docker](https://yeasy.gitbooks.io/docker_practice/introduction/_images/docker.png)
+
 ## Install docker on Ubuntu Linux
 
 ### Reference: https://yeasy.gitbooks.io/docker_practice/install/ubuntu.html
