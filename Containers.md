@@ -143,7 +143,27 @@ $ docker image ls
 $ docker image rm [options] <image1> [<image2> ...]
 ```
 
-## Use Dockerfile to build an image
+## Use `Dockerfile` to build an image
+
+### New a file and name it `Dockerfile`
+Use `mynginx` as an example:
+```
+$ mkdir mynginx
+$ cd mynginx
+$ touch Dockerfile
+```
+### Find a base of our `docker` image
+After opening `Dockerfile`, we can revise it by adding lines. 
+Here we use the existing image `nginx` as an example:
+```
+FROM nginx
+```
+### Build new layers for the image
+We can treat the file as a shell when we use the command `RUN`. For example:
+```
+RUN apt-get update
+```
+
 
 
 # Set up a K8S cluster
