@@ -132,7 +132,7 @@ $ sudo systemctl start docker
 ```
 
 ### Set a new user group
-``sudo'' is already added in the group, and we can add ``ve450'' in the group by:
+"sudo" is already added in the group, and we can add "ve450" in the group by:
 
 ```
 $ sudo usermod -aG docker ve450
