@@ -28,9 +28,10 @@ In order to try out the vSphere RESTful API, make sure the following are availab
 
 # Deploy VM
 1. Expand the resources for Deploy VM
-1. Make sure the login request is sent to the following endpoint `https://{{vc}}/rest/com/vmware/cis/session` using `Basic Auth` type of authorization. Fill in the username and password as shown in the image below.
 
-2. Click on Update Request button
+2. Make sure the login request is sent to the following endpoint `https://{{vc}}/rest/com/vmware/cis/session` using `Basic Auth` type of authorization. Fill in the username and password as shown in the image below.
+
+3. Click on Update Request button
 
 # Destroy VM
 
