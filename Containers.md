@@ -163,6 +163,16 @@ We can treat the file as a shell when we use the command `RUN`. For example:
 ```
 RUN apt-get update
 ```
+However, if you want to avoid adding two much layers (here, one `RUN` command means one new layer), you can use `&&` to avoid building new layers over and over again. Like:
+```
+FROM debian:stretch
+
+RUN buildDeps='gcc libc6-dev make wget' \
+    && apt-get update \
+    && apt-get install -y $buildDeps \
+    && wget -O redis.tar.gz "http://download.redis.io/releases/redis-5.0.3.tar.gz" \
+    && ....
+```
 
 
 
