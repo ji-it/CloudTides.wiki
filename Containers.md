@@ -214,3 +214,4 @@ To use the images, we replace the normal `gcd.io` with `gcr.azk8s.cn`.
 
 ## Installation of `Kubernetes`
 Here, all gcr.io have been replaced into `gcr.azk8s.cn`. 
+Reference: https://blog.inkubate.io/deploy-kubernetes-1-9-from-scratch-on-vmware-vsphere/
