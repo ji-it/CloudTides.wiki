@@ -33,7 +33,7 @@ In order to try out the vSphere RESTful API, make sure the following are availab
 
 3. Click on Update Request button
 
-4. Perform the actions using [RESTful API Test Cases](https://github.com/dzl84/CloudTides/blob/master/doc/index.html)
+4. Perform the actions using [RESTful API Test Cases](http://htmlpreview.github.io/?https://github.com/dzl84/CloudTides/blob/master/doc/index.html)
 
 # Additional vSphere API References
 [vSphere API Reference](https://code.vmware.com/apis/366/vsphere-automation/VMware-vSphere-Automation-SDK-REST-6.7.0/docs/apidocs/)
