@@ -24,15 +24,16 @@ In order to try out the vSphere RESTful API, make sure the following are availab
 
 ![Step 3: Creating an environment](https://github.com/dzl84/CloudTides/blob/master/doc/create_env_postman_3.png)
 
-6. Download the collection attached here and import into Postman using the `Import` button and dragging the `.json` file.
+6. Download the collection attached [here](https://github.com/dzl84/CloudTides/blob/master/doc/vSphere%20REST%20use%20cases.postman_collection.json) and import into Postman using the `Import` button and dragging the `.json` file.
 
-# Deploy VM
-1. Expand the resources for Deploy VM
+# Before Use
+1. Expand the resources for Deploy VM, or Destroy VM
 
 2. Make sure the login request is sent to the following endpoint `https://{{vc}}/rest/com/vmware/cis/session` using `Basic Auth` type of authorization. Fill in the username and password as shown in the image below.
 
 3. Click on Update Request button
 
-# Destroy VM
+4. Perform the actions using [RESTful API Test Cases](https://github.com/dzl84/CloudTides/blob/master/doc/index.html)
 
 # Additional vSphere API References
+[vSphere API Reference](https://code.vmware.com/apis/366/vsphere-automation/VMware-vSphere-Automation-SDK-REST-6.7.0/docs/apidocs/)
