@@ -61,3 +61,5 @@ Useful link: https://boinc.berkeley.edu/wiki/Boinccmd_tool
 ## A VM template created with BOINC installed
 
 Refer to https://www.nakivo.com/blog/vm-templates-a-to-z/ for detailed steps.
+
+After the VM is created, click the network connection in the VM setting page.
