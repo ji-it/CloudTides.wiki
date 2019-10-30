@@ -22,7 +22,7 @@ ssh username@ip_address
 Install BOINC client in your VM,
 
 ```
-sudo apt-get install boinc-client
+$ sudo apt-get install boinc-client
 ```
 
 Useful links: https://boinc.berkeley.edu/wiki/Installing_BOINC_on_Ubuntu, https://boinc.berkeley.edu/wiki/Installing_on_Linux
@@ -34,19 +34,19 @@ Register on https://setiathome.berkeley.edu/ and https://scienceunited.org/
 In your VM, change to root identity,
 
 ```
-sudo -s
+$ sudo -s
 ```
 
 Change to BOINC directory,
 
 ```
-cd /var/lib/boinc
+$ cd /var/lib/boinc
 ```
 
 To attach to your account,
 
 ```
-boinccmd --project_attach URL account_key
+$ boinccmd --project_attach URL account_key
 ```
 
 where the account key can be found at https://setiathome.berkeley.edu/weak_auth.php.
@@ -54,7 +54,7 @@ where the account key can be found at https://setiathome.berkeley.edu/weak_auth.
 To use account manager ScienceUnited,
 
 ```
-boinccmd --acct_mgr attach https://scienceunited.org/ name password
+$ boinccmd --acct_mgr attach https://scienceunited.org/ name password
 ```
 
 Useful link: https://boinc.berkeley.edu/wiki/Boinccmd_tool
