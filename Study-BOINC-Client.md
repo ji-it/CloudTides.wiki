@@ -63,3 +63,5 @@ Useful link: https://boinc.berkeley.edu/wiki/Boinccmd_tool
 Refer to https://www.nakivo.com/blog/vm-templates-a-to-z/ for detailed steps.
 
 After the VM is created, click the network connection in the VM setting page.
+
+<div align=left><img width="425" height="450" src=https://github.com/dzl84/CloudTides/blob/master/doc/network/note1.png/></div>
