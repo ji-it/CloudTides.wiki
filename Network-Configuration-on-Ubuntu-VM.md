@@ -38,7 +38,7 @@ Type in `ifconfig` to see the new network settings. It may happen there are two 
 $ ip addr
 ```
 
-to find all the IPv4 and IPv6 addresses. If a secondary IPv4 address exists, usually the original ip same as that of the base VM. Delete it by
+to find all the IPv4 and IPv6 addresses. If a secondary IPv4 address exists, usually the original ip same as that of the base VM, like `10.11.16.108` in our case. Delete it by
 
 ```
 $ sudo ip addr del address dev ens160
