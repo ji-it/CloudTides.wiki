@@ -10,6 +10,8 @@ $ ifconfig
 
 to see the network configuration on the VM. Typically the first is the network adapter name.
 
+![network](https://github.com/dzl84/CloudTides/blob/master/doc/network/note2.png)
+
 To assign a new static ip address to the VM, edit the file `/etc/network/interfaces`
 
 ```
