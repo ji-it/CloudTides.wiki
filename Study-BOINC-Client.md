@@ -74,10 +74,10 @@ network:
             dhcp-identifier: mac
 ```
 
-where `nicdevicename` is the name of your network device. Type in `ifconfig' to check it.
+where `nicdevicename` is the name of your network device. Type in `ifconfig` to check it.
 
 ![network](https://github.com/dzl84/CloudTides/blob/master/doc/network/note2.png)
 
-After the VM is created, click the network connection in the VM setting page.
+After the VM is created, click on the network connection in the VM setting page.
 
 <div align=left><img width="425" height="450" src=https://github.com/dzl84/CloudTides/blob/master/doc/network/note1.png/></div>
