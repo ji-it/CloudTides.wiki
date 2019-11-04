@@ -1,4 +1,4 @@
-## Setup a vm with BOINC client installed
+## Setup a VM with BOINC client installed
 
 Refer to https://www.nakivo.com/blog/vm-templates-a-to-z/ for detailed steps.
 
@@ -61,6 +61,22 @@ Useful link: https://boinc.berkeley.edu/wiki/Boinccmd_tool
 ## A VM template created with BOINC installed
 
 Refer to https://www.nakivo.com/blog/vm-templates-a-to-z/ for detailed steps.
+
+If the OS of the VM is `Ubuntu 18.04`, the network configuration should be modified before converting it to a template. Otherwise the deplyed VM from this template will share the same ip address with the base one. In the file `/etc/netplan/xxx.yaml`, replace the content with the following lines:
+
+```
+network:
+    renderer: networkd
+    version: 2
+    ethernets:
+        nicdevicename:
+            dhcp4: true
+            dhcp-identifier: mac
+```
+
+where `nicdevicename` is the name of your network device. Type in `ifconfig' to check it.
+
+![network](https://github.com/dzl84/CloudTides/blob/master/doc/network/note2.png)
 
 After the VM is created, click the network connection in the VM setting page.
 
