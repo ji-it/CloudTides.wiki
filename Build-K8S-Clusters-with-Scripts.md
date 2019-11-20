@@ -12,7 +12,7 @@
 on the client machine. 
 4. The script executed on the master node will generate a file named `add.txt`. It will be useful for worker nodes to join the cluster. 
 5. Using `scp`, send the `add.txt` file to the home directory of the VM which will be used as a worker. 
-6. On the client machine, use 
+6. For the worker node, use 
 > python execute_program.py -s (the address of vCenter, 202.121.180.3) -u (username) -p (password) -i (address of VM) -r (username of VM) -w (password of VM) -l /home/ve450/kube-worker-script -f "/etc/network/interfaces > /tmp/plop"`
 7. The script will make use of `add.txt` and get the key to join the cluster. Then it will join the cluster. 
 
