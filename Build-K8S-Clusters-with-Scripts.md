@@ -15,6 +15,6 @@
 
 ### Possible problems
 
-1. The way to get the IP address for the newly create VMs. 
+1. I have not found way so far to get the IP address for the newly create VMs. 
 2. To ensure a smooth login with `ssh`, I set **StrictHostKeyChecking** to `no`, which may bring security issues. 
 3. (**Important**) When the project runs, many VMs will be deployed and then destroyed. For example, Shen Zhe once created a VM with IP `10.11.16.108`, and he deleted it after that. Yesterday I deployed a new VM and it has the same IP `10.11.16.108`. Since I have once `ssh` to the old VM, when I now `ssh` to the new VM, the system will check the `known_hosts` file and then find that the RSA keys do not match. So there will be a login failure. 
