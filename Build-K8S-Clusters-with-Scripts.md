@@ -3,5 +3,6 @@
 > 2. Clone the whole CloudTides repository on your client machine. 
 > 3. Execute `git clone https://github.com/vmware/pyvmomi-community-samples` and copy the `tools` folder under `Tools` in our `PyVmomi` package. 
 
-1. Use the template named `kube-scripts-updated` to deploy two VMs (1 for master node, 1 for worker node). The 3 scripts (kube-master-script, kube-worker-script and kube-worker-script-delete) are pre-stored within it. 
+1. Use the template named `kube-scripts-updated` to deploy two VMs (1 for master node, 1 for worker node). The 3 scripts (kube-master-script, kube-worker-script and kube-worker-script-delete) are pre-stored within it. Get the IP address of these VMs. 
 2. On the client machine, `cd` to the directory of the file `execute_program.py`. 
+3. For the master node, use `python execute_program.py -s (the address of vCenter, 202.121.180.3) -u (username) -p (password) -i (address of VM) -r (username of VM) -w (password of VM) -l /home/ve450/kube-scripts-updated -f "/etc/network/interfaces > /tmp/plop"`. 
