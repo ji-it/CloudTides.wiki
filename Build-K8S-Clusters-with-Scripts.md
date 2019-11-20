@@ -1,3 +1,7 @@
 > Note that in order to successfully finish the following steps, you have to first: 
-> 1. Generate a RSA-key pair on your own client machine and revise the authorized_key file under the /root/.ssh directory to add your public key. 
+> 1. Generate a RSA-key pair on your own client machine and revise the authorized_key file under the /root/.ssh directory to add your public key (for root-login). 
 > 2. Clone the whole CloudTides repository on your client machine. 
+> 3. Execute `git clone https://github.com/vmware/pyvmomi-community-samples` and copy the `tools` folder under `Tools` in our `PyVmomi` package. 
+
+1. Use the template named `kube-scripts-updated` to deploy two VMs (1 for master node, 1 for worker node). The 3 scripts (kube-master-script, kube-worker-script and kube-worker-script-delete) are pre-stored within it. 
+2. On the client machine, `cd` to the directory of the file `execute_program.py`. 
