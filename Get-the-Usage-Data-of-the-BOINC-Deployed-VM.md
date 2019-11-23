@@ -1,0 +1,15 @@
+## Note
+
+Every time you new a BOINC deployed VM, please set its annotation as `BOINC`. 
+
+## Get the data of BOINC Deployed VM
+
+Use the command
+
+`python get_vm_usage.py -s (IP address of vCenter) -u (user) -p (password) -S`
+
+you will get a file named `Information.json`. The format is like:
+
+> {ipAddress1: {"Name": Name_of_VM_1, "Memory": Memory_Usage_in_MB_1, "CPU": CPU_Usage_1}, ipAddress2: {"Name": Name_of_VM_2, "Memory": Memory_Usage_in_MB_2, "CPU": CPU_Usage_2}, ...}
+
+This JSON file collects every VM whose annotation is **exactly** `BOINC`. 
