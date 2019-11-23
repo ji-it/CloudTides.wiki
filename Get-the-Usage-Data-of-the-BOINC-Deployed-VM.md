@@ -6,7 +6,7 @@ Every time you new a BOINC deployed VM, please set its annotation as `BOINC`.
 
 In folder `pyVmomi`, you will find the file `get_vm_usage.py`. 
 
-## Get the data of BOINC Deployed VM
+## Get the Data of BOINC Deployed VM
 
 Use the command
 
