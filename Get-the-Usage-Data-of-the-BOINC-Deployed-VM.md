@@ -1,6 +1,6 @@
 ## Note
 
-Every time you new a BOINC deployed VM, please set its annotation as `BOINC`. 
+Every time you new a BOINC deployed VM, please set its annotation as `BOINC`. To set the annotation with scripts, please use `clone_vm_annotation_added.py`. It will deploy a VM from a required template and directly set its annotation as `BOINC`. 
 
 ## Script
 
