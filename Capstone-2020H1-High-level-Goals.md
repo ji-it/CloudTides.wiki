@@ -1,6 +1,6 @@
 * CloudTides server setup
 > * Refactor current python code to Golang
-> * Refactor current VUE code to Angular + Clarity
+> * Refactor current REACT code to Angular + Clarity
 > * Setup 1 staging and 1 production env for CloudTides in UMJI cloud
 > * Setup CICD pipeline for CloudTides using Jenkins in UMJI cloud or github service
 > * Review and refine the workflow
